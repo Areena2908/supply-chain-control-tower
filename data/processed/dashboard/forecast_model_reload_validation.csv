@@ -1,0 +1,7 @@
+model,file,file_exists,reload_success,prediction_match,maximum_absolute_difference,error
+ARIMA Full History,models/future_arima_full_history.pkl,True,True,True,0.0,
+ARIMA Recent History,models/future_arima_recent_history.pkl,True,True,True,0.0,
+SES Full History,models/future_ses_full_history.pkl,True,False,False,,type object 'HoltWintersResults' has no attribute 'load'
+SES Recent History,models/future_ses_recent_history.pkl,True,False,False,,type object 'HoltWintersResults' has no attribute 'load'
+Moving Average 14,models/future_moving_average_14.json,True,True,True,0.0,
+Moving Average 28,models/future_moving_average_28.json,True,True,True,0.0,

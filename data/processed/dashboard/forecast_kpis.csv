@@ -1,0 +1,18 @@
+metric,value,unit,description
+Historical observations,1127.0,days,Number of historical daily demand observations
+Historical demand,367591.0,units,Total non-canceled ordered units
+Forecasting candidates,16.0,models,Unique historical forecasting candidates
+Successful historical evaluations,61.0,evaluations,Completed model and strategy evaluations
+Failed historical evaluations,3.0,evaluations,Documented historical statistical model failures
+Verified exported models,4.0,models,Models successfully reloaded and reproduced
+Latest 28-day average demand,65.71428571428571,units/day,Recent historical demand level
+Fixed Origin validation WAPE,7.786096492744464,%,Simple Exponential Smoothing
+Fixed Origin test WAPE,390.4931571822987,%,Simple Exponential Smoothing
+Walk Forward validation WAPE,7.861540541694038,%,"ARIMA (1,1,1)"
+Walk Forward test WAPE,28.635517074820307,%,"ARIMA (1,1,1)"
+7-day forecast demand,459.896766353519,units,Moving Average 28
+7-day backtest WAPE,2.4650749056005377,%,Exploratory recent-regime backtest
+14-day forecast demand,920.3429596887112,units,Moving Average 28
+14-day backtest WAPE,2.4027840943571053,%,Exploratory recent-regime backtest
+30-day forecast demand,1973.098657873437,units,Moving Average 28
+30-day backtest WAPE,2.3072605254911145,%,Exploratory recent-regime backtest

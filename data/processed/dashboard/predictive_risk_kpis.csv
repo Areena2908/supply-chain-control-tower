@@ -1,0 +1,15 @@
+metric,value,unit
+Classification Models,9,models
+Champion Model,XGBoost - Full,model
+Validation Average Precision,0.8611077271516275,score
+Test ROC-AUC,0.776104518105013,score
+Test Average Precision,0.8586362565528614,score
+Test F1 Score,0.7436637792749439,score
+Test Orders,8043,orders
+Actual Late Orders,4636,orders
+Review Capacity,20,percent
+Prioritized Orders,1609,orders
+Captured Late Orders,1577.0,orders
+Operational Lift,1.7003968456122835,times
+Additional Late Orders Identified,649.5694392639563,orders versus expected random selection
+Shipping Baseline AP Gain,7.078838137659971,percentage points

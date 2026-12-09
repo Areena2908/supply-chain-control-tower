@@ -1,0 +1,240 @@
+model,feature,mean_absolute_contribution,mean_signed_contribution,method,scale,sample_size,rank
+XGBoost - Full,categorical__shipping_mode_First Class,0.8522359132766724,0.5744485259056091,Tree SHAP,Log odds,300,1
+XGBoost - Full,numeric__scheduled_shipping_days,0.7132852077484131,0.17953521013259888,Tree SHAP,Log odds,300,2
+XGBoost - Full,numeric__order_hour,0.14728954434394836,0.017138153314590454,Tree SHAP,Log odds,300,3
+XGBoost - Full,categorical__shipping_mode_Second Class,0.13299670815467834,0.010190081782639027,Tree SHAP,Log odds,300,4
+XGBoost - Full,categorical__shipping_mode_Standard Class,0.1043412908911705,0.013474860228598118,Tree SHAP,Log odds,300,5
+XGBoost - Full,numeric__order_week_of_year,0.03690003603696823,-0.029470717534422874,Tree SHAP,Log odds,300,6
+XGBoost - Full,numeric__order_hour_sin,0.03604957461357117,0.006682688370347023,Tree SHAP,Log odds,300,7
+XGBoost - Full,numeric__order_year,0.034752361476421356,-0.034752361476421356,Tree SHAP,Log odds,300,8
+XGBoost - Full,numeric__average_value_per_unit,0.02730356901884079,0.016176337376236916,Tree SHAP,Log odds,300,9
+XGBoost - Full,categorical__shipping_mode_Same Day,0.021952299401164055,0.0010407441295683384,Tree SHAP,Log odds,300,10
+XGBoost - Full,numeric__effective_discount_rate,0.018856866285204887,0.01249084435403347,Tree SHAP,Log odds,300,11
+XGBoost - Full,numeric__total_units,0.012037391774356365,0.011797064915299416,Tree SHAP,Log odds,300,12
+XGBoost - Full,numeric__average_value_per_item,0.010646098293364048,-0.006690870970487595,Tree SHAP,Log odds,300,13
+XGBoost - Full,numeric__net_order_value,0.009329798631370068,0.0016739072743803263,Tree SHAP,Log odds,300,14
+XGBoost - Full,numeric__gross_order_value,0.008035142906010151,0.001105050789192319,Tree SHAP,Log odds,300,15
+XGBoost - Full,numeric__order_day_of_month,0.007331852801144123,0.0002555953396949917,Tree SHAP,Log odds,300,16
+XGBoost - Full,numeric__total_discount,0.006170311942696571,0.005317750386893749,Tree SHAP,Log odds,300,17
+XGBoost - Full,numeric__order_day_of_week,0.004668262787163258,0.0015055645490065217,Tree SHAP,Log odds,300,18
+XGBoost - Full,categorical__order_size_band_2-3 Units,0.004646182060241699,0.004452734719961882,Tree SHAP,Log odds,300,19
+XGBoost - Full,categorical__order_country_Reino Unido,0.00447766063734889,-0.0015202201902866364,Tree SHAP,Log odds,300,20
+XGBoost - Full,categorical__order_region_Western Europe,0.0032792575657367706,0.0015195126179605722,Tree SHAP,Log odds,300,21
+XGBoost - Full,numeric__order_hour_cos,0.003151492215692997,-0.000900565180927515,Tree SHAP,Log odds,300,22
+XGBoost - Full,numeric__order_month,0.002783169038593769,-0.0009339531534351408,Tree SHAP,Log odds,300,23
+XGBoost - Full,numeric__order_month_cos,0.002452634274959564,0.0016239871038123965,Tree SHAP,Log odds,300,24
+XGBoost - Full,categorical__market_Pacific Asia,0.002414827700704336,0.0016220364486798644,Tree SHAP,Log odds,300,25
+XGBoost - Full,numeric__unique_departments,0.002383496379479766,-0.0023766907397657633,Tree SHAP,Log odds,300,26
+XGBoost - Full,categorical__order_country_Cuba,0.0023368920665234327,0.0023368920665234327,Tree SHAP,Log odds,300,27
+XGBoost - Full,numeric__weekday_sin,0.002289309399202466,7.220399857033044e-05,Tree SHAP,Log odds,300,28
+XGBoost - Full,categorical__order_region_Southern Europe,0.0021457707043737173,-0.0011972504435107112,Tree SHAP,Log odds,300,29
+XGBoost - Full,numeric__is_single_unit_order,0.0019765726756304502,0.0016818662406876683,Tree SHAP,Log odds,300,30
+XGBoost - Full,numeric__weekday_cos,0.0019643327686935663,0.00020467479771468788,Tree SHAP,Log odds,300,31
+XGBoost - Full,numeric__average_units_per_item,0.001920432085171342,0.000958851189352572,Tree SHAP,Log odds,300,32
+XGBoost - Full,numeric__total_order_items,0.0019147106213495135,0.001906084013171494,Tree SHAP,Log odds,300,33
+XGBoost - Full,numeric__order_month_sin,0.0017028347356244922,-0.000708491716068238,Tree SHAP,Log odds,300,34
+XGBoost - Full,categorical__customer_segment_Corporate,0.0016527700936421752,-8.813433669274673e-05,Tree SHAP,Log odds,300,35
+XGBoost - Full,categorical__order_country_Italia,0.001612889114767313,-0.0005787845002487302,Tree SHAP,Log odds,300,36
+XGBoost - Full,categorical__order_country_Australia,0.0014342626091092825,0.0008563451119698584,Tree SHAP,Log odds,300,37
+XGBoost - Full,categorical__order_country_Alemania,0.0013054305454716086,0.0004406696534715593,Tree SHAP,Log odds,300,38
+XGBoost - Full,numeric__unique_products,0.0011147080222144723,-0.0011147080222144723,Tree SHAP,Log odds,300,39
+XGBoost - Full,categorical__market_Europe,0.0009628070401959121,0.0005634039407595992,Tree SHAP,Log odds,300,40
+XGBoost - Full,categorical__order_size_band_4-5 Units,0.0008813405293039978,-0.000855322286952287,Tree SHAP,Log odds,300,41
+XGBoost - Full,categorical__order_size_band_More Than 10 Units,0.0008810144499875605,-8.824608812574297e-05,Tree SHAP,Log odds,300,42
+XGBoost - Full,numeric__unique_categories,0.0008808213751763105,-0.0008807965205051005,Tree SHAP,Log odds,300,43
+XGBoost - Full,categorical__customer_segment_Home Office,0.0007875814335420728,-5.6503649830119684e-06,Tree SHAP,Log odds,300,44
+XGBoost - Full,categorical__customer_segment_Consumer,0.0007415357977151871,-7.920590724097565e-05,Tree SHAP,Log odds,300,45
+XGBoost - Full,categorical__order_country_República Democrática del Congo,0.000577083439566195,-0.000577083439566195,Tree SHAP,Log odds,300,46
+XGBoost - Full,categorical__order_country_Panamá,0.0005689692334271967,0.0005689692334271967,Tree SHAP,Log odds,300,47
+XGBoost - Full,categorical__order_country_El Salvador,0.0005243805353529751,-0.0005242921761237085,Tree SHAP,Log odds,300,48
+XGBoost - Full,categorical__order_country_Malasia,0.0005193518591113389,0.00040620763320475817,Tree SHAP,Log odds,300,49
+XGBoost - Full,categorical__order_region_South of  USA,0.0005189841031096876,-0.0005189841031096876,Tree SHAP,Log odds,300,50
+XGBoost - Full,categorical__order_region_Oceania,0.00047601957339793444,0.0002361182851018384,Tree SHAP,Log odds,300,51
+XGBoost - Full,categorical__order_region_Eastern Asia,0.00046086369547992945,0.00019044642976950854,Tree SHAP,Log odds,300,52
+XGBoost - Full,numeric__is_month_end,0.00036992112291045487,1.6609150407020934e-05,Tree SHAP,Log odds,300,53
+XGBoost - Full,categorical__order_region_Canada,0.0003646038821898401,0.0003646038821898401,Tree SHAP,Log odds,300,54
+XGBoost - Full,categorical__order_region_West Africa,0.00034125769161619246,0.00033921946305781603,Tree SHAP,Log odds,300,55
+XGBoost - Full,numeric__has_discount,0.0003208290145266801,0.00018941768212243915,Tree SHAP,Log odds,300,56
+XGBoost - Full,categorical__order_region_Northern Europe,0.0003204422246199101,-0.00015155969595070928,Tree SHAP,Log odds,300,57
+XGBoost - Full,categorical__order_country_Polonia,0.00029412732692435384,0.00029412732692435384,Tree SHAP,Log odds,300,58
+XGBoost - Full,categorical__order_region_Caribbean,0.0002736468450166285,0.0002736468450166285,Tree SHAP,Log odds,300,59
+XGBoost - Full,categorical__order_country_Filipinas,0.00024361272517126054,0.00012557469017338008,Tree SHAP,Log odds,300,60
+XGBoost - Full,categorical__order_region_Central America,0.00022794559481553733,0.0001697181141935289,Tree SHAP,Log odds,300,61
+XGBoost - Full,categorical__order_country_Chile,0.00021638850739691406,-0.00021638850739691406,Tree SHAP,Log odds,300,62
+XGBoost - Full,categorical__order_country_Brasil,0.00020583152945619076,0.00020583152945619076,Tree SHAP,Log odds,300,63
+XGBoost - Full,categorical__order_country_Colombia,0.00020535367366392165,0.00020535367366392165,Tree SHAP,Log odds,300,64
+XGBoost - Full,categorical__order_country_Mozambique,0.00020237991702742875,-0.00020237991702742875,Tree SHAP,Log odds,300,65
+XGBoost - Full,categorical__market_LATAM,0.00019128143321722746,0.00019128143321722746,Tree SHAP,Log odds,300,66
+XGBoost - Full,categorical__order_country_Bélgica,0.00018024171004071832,0.00012133413110859692,Tree SHAP,Log odds,300,67
+XGBoost - Full,categorical__market_Africa,0.00016563761164434254,0.00016563761164434254,Tree SHAP,Log odds,300,68
+XGBoost - Full,categorical__order_country_Japón,0.00016447097004856914,0.00011018315854016691,Tree SHAP,Log odds,300,69
+XGBoost - Full,categorical__order_country_Nigeria,0.00016088158008642495,0.00016088158008642495,Tree SHAP,Log odds,300,70
+XGBoost - Full,categorical__order_country_Suecia,0.00016057163884397596,4.6864643081789836e-05,Tree SHAP,Log odds,300,71
+XGBoost - Full,categorical__order_country_Venezuela,0.00015860766870900989,-0.00015860766870900989,Tree SHAP,Log odds,300,72
+XGBoost - Full,categorical__order_size_band_6-10 Units,0.00015536812134087086,0.0001540302182547748,Tree SHAP,Log odds,300,73
+XGBoost - Full,categorical__order_country_Canada,0.00014313720748759806,0.00014313720748759806,Tree SHAP,Log odds,300,74
+XGBoost - Full,categorical__order_country_Rusia,0.00013393230619840324,9.642804798204452e-05,Tree SHAP,Log odds,300,75
+XGBoost - Full,categorical__order_country_Francia,0.00013163749827072024,2.801931077556219e-05,Tree SHAP,Log odds,300,76
+XGBoost - Full,categorical__order_region_Central Africa,0.00011477896623546258,-0.00011477896623546258,Tree SHAP,Log odds,300,77
+XGBoost - Full,categorical__order_country_Finlandia,0.00010567116260062903,0.00010567116260062903,Tree SHAP,Log odds,300,78
+XGBoost - Full,categorical__order_country_Camerún,9.785931615624577e-05,9.785931615624577e-05,Tree SHAP,Log odds,300,79
+XGBoost - Full,categorical__order_country_Perú,9.444021998206154e-05,9.444021998206154e-05,Tree SHAP,Log odds,300,80
+XGBoost - Full,categorical__order_country_Hungría,9.142965427599847e-05,-9.142965427599847e-05,Tree SHAP,Log odds,300,81
+XGBoost - Full,categorical__order_country_Noruega,8.705358777660877e-05,5.188980503589846e-05,Tree SHAP,Log odds,300,82
+XGBoost - Full,categorical__order_region_West of USA,7.046268729027361e-05,7.046268729027361e-05,Tree SHAP,Log odds,300,83
+XGBoost - Full,categorical__order_country_Guatemala,6.5373613324482e-05,6.5373613324482e-05,Tree SHAP,Log odds,300,84
+XGBoost - Full,categorical__order_country_República Checa,6.309929449344054e-05,-6.309929449344054e-05,Tree SHAP,Log odds,300,85
+XGBoost - Full,categorical__order_country_Estados Unidos,6.223568198038265e-05,-6.223568198038265e-05,Tree SHAP,Log odds,300,86
+XGBoost - Full,categorical__order_country_Israel,6.0572139773285016e-05,-6.0572139773285016e-05,Tree SHAP,Log odds,300,87
+XGBoost - Full,categorical__order_country_Argentina,6.0066879086662084e-05,6.0066879086662084e-05,Tree SHAP,Log odds,300,88
+XGBoost - Full,categorical__order_region_US Center,5.456298458739184e-05,-5.456298458739184e-05,Tree SHAP,Log odds,300,89
+XGBoost - Full,categorical__order_country_Senegal,5.3646879678126425e-05,5.3646879678126425e-05,Tree SHAP,Log odds,300,90
+XGBoost - Full,categorical__order_region_Central Asia,5.313913061399944e-05,-5.313913061399944e-05,Tree SHAP,Log odds,300,91
+XGBoost - Full,categorical__order_country_Nicaragua,5.1936083764303476e-05,5.1936083764303476e-05,Tree SHAP,Log odds,300,92
+XGBoost - Full,categorical__order_country_Marruecos,5.173716999706812e-05,5.173716999706812e-05,Tree SHAP,Log odds,300,93
+XGBoost - Full,categorical__order_country_Turquía,4.837875167140737e-05,-4.837875167140737e-05,Tree SHAP,Log odds,300,94
+XGBoost - Full,categorical__order_country_Haití,4.303955938667059e-05,-4.303955938667059e-05,Tree SHAP,Log odds,300,95
+XGBoost - Full,numeric__is_multi_department_order,4.1848208638839424e-05,4.1687915654620156e-05,Tree SHAP,Log odds,300,96
+XGBoost - Full,categorical__order_country_Togo,4.1008453990798444e-05,4.1008453990798444e-05,Tree SHAP,Log odds,300,97
+XGBoost - Full,numeric__is_single_item_order,3.0473735023406334e-05,-3.0315201001940295e-05,Tree SHAP,Log odds,300,98
+XGBoost - Full,categorical__order_country_Ecuador,3.02234293485526e-05,-3.02234293485526e-05,Tree SHAP,Log odds,300,99
+XGBoost - Full,categorical__order_country_Ghana,2.7130907255923375e-05,-2.7130907255923375e-05,Tree SHAP,Log odds,300,100
+XGBoost - Full,categorical__order_country_Sudán,2.6509762392379344e-05,2.6509762392379344e-05,Tree SHAP,Log odds,300,101
+XGBoost - Full,categorical__order_region_North Africa,2.6203411835012957e-05,2.6203411835012957e-05,Tree SHAP,Log odds,300,102
+XGBoost - Full,categorical__order_country_Kenia,2.199713526351843e-05,2.199713526351843e-05,Tree SHAP,Log odds,300,103
+XGBoost - Full,categorical__order_country_Kazajistán,1.879973933682777e-05,-1.879973933682777e-05,Tree SHAP,Log odds,300,104
+XGBoost - Full,categorical__order_country_Jamaica,1.7047377696144395e-05,1.7047377696144395e-05,Tree SHAP,Log odds,300,105
+XGBoost - Full,categorical__order_country_República Centroafricana,0.0,0.0,Tree SHAP,Log odds,300,106
+XGBoost - Full,categorical__order_region_East of USA,0.0,0.0,Tree SHAP,Log odds,300,107
+XGBoost - Full,categorical__order_country_República Dominicana,0.0,0.0,Tree SHAP,Log odds,300,108
+XGBoost - Full,categorical__order_country_República de Gambia,0.0,0.0,Tree SHAP,Log odds,300,109
+XGBoost - Full,categorical__order_region_Eastern Europe,0.0,0.0,Tree SHAP,Log odds,300,110
+XGBoost - Full,categorical__order_country_República del Congo,0.0,0.0,Tree SHAP,Log odds,300,111
+XGBoost - Full,categorical__order_country_Bangladés,0.0,0.0,Tree SHAP,Log odds,300,112
+XGBoost - Full,categorical__order_country_Qatar,0.0,0.0,Tree SHAP,Log odds,300,113
+XGBoost - Full,categorical__order_country_Níger,0.0,0.0,Tree SHAP,Log odds,300,114
+XGBoost - Full,categorical__order_country_Myanmar (Birmania),0.0,0.0,Tree SHAP,Log odds,300,115
+XGBoost - Full,categorical__order_country_México,0.0,0.0,Tree SHAP,Log odds,300,116
+XGBoost - Full,categorical__order_country_Namibia,0.0,0.0,Tree SHAP,Log odds,300,117
+XGBoost - Full,categorical__order_country_Nepal,0.0,0.0,Tree SHAP,Log odds,300,118
+XGBoost - Full,categorical__order_region_South Asia,0.0,0.0,Tree SHAP,Log odds,300,119
+XGBoost - Full,categorical__order_country_Nueva Zelanda,0.0,0.0,Tree SHAP,Log odds,300,120
+XGBoost - Full,categorical__order_country_Omán,0.0,0.0,Tree SHAP,Log odds,300,121
+XGBoost - Full,categorical__order_country_Portugal,0.0,0.0,Tree SHAP,Log odds,300,122
+XGBoost - Full,categorical__order_country_Pakistán,0.0,0.0,Tree SHAP,Log odds,300,123
+XGBoost - Full,categorical__order_region_South America,0.0,0.0,Tree SHAP,Log odds,300,124
+XGBoost - Full,categorical__order_country_Papúa Nueva Guinea,0.0,0.0,Tree SHAP,Log odds,300,125
+XGBoost - Full,categorical__order_country_Paraguay,0.0,0.0,Tree SHAP,Log odds,300,126
+XGBoost - Full,categorical__order_country_Países Bajos,0.0,0.0,Tree SHAP,Log odds,300,127
+XGBoost - Full,categorical__order_country_Rumania,0.0,0.0,Tree SHAP,Log odds,300,128
+XGBoost - Full,categorical__order_country_Ruanda,0.0,0.0,Tree SHAP,Log odds,300,129
+XGBoost - Full,categorical__order_country_Singapur,0.0,0.0,Tree SHAP,Log odds,300,130
+XGBoost - Full,categorical__order_region_East Africa,0.0,0.0,Tree SHAP,Log odds,300,131
+XGBoost - Full,categorical__order_country_Serbia,0.0,0.0,Tree SHAP,Log odds,300,132
+XGBoost - Full,categorical__order_country_Ucrania,0.0,0.0,Tree SHAP,Log odds,300,133
+XGBoost - Full,categorical__order_country_Uganda,0.0,0.0,Tree SHAP,Log odds,300,134
+XGBoost - Full,categorical__order_country_Uruguay,0.0,0.0,Tree SHAP,Log odds,300,135
+XGBoost - Full,categorical__order_country_Uzbekistán,0.0,0.0,Tree SHAP,Log odds,300,136
+XGBoost - Full,categorical__market_USCA,0.0,0.0,Tree SHAP,Log odds,300,137
+XGBoost - Full,categorical__order_country_Vietnam,0.0,0.0,Tree SHAP,Log odds,300,138
+XGBoost - Full,categorical__order_country_Yemen,0.0,0.0,Tree SHAP,Log odds,300,139
+XGBoost - Full,categorical__order_country_Yibuti,0.0,0.0,Tree SHAP,Log odds,300,140
+XGBoost - Full,categorical__order_country_Zambia,0.0,0.0,Tree SHAP,Log odds,300,141
+XGBoost - Full,categorical__order_country_Zimbabue,0.0,0.0,Tree SHAP,Log odds,300,142
+XGBoost - Full,numeric__is_multi_category_order,0.0,0.0,Tree SHAP,Log odds,300,143
+XGBoost - Full,numeric__is_multi_product_order,0.0,0.0,Tree SHAP,Log odds,300,144
+XGBoost - Full,numeric__is_month_start,0.0,0.0,Tree SHAP,Log odds,300,145
+XGBoost - Full,numeric__is_weekend,0.0,0.0,Tree SHAP,Log odds,300,146
+XGBoost - Full,numeric__order_quarter,0.0,0.0,Tree SHAP,Log odds,300,147
+XGBoost - Full,categorical__order_country_Túnez,0.0,0.0,Tree SHAP,Log odds,300,148
+XGBoost - Full,categorical__order_country_Turkmenistán,0.0,0.0,Tree SHAP,Log odds,300,149
+XGBoost - Full,categorical__order_country_Trinidad y Tobago,0.0,0.0,Tree SHAP,Log odds,300,150
+XGBoost - Full,categorical__order_country_SudAfrica,0.0,0.0,Tree SHAP,Log odds,300,151
+XGBoost - Full,categorical__order_country_Sierra Leona,0.0,0.0,Tree SHAP,Log odds,300,152
+XGBoost - Full,categorical__order_country_Montenegro,0.0,0.0,Tree SHAP,Log odds,300,153
+XGBoost - Full,categorical__order_country_Siria,0.0,0.0,Tree SHAP,Log odds,300,154
+XGBoost - Full,categorical__order_country_Somalia,0.0,0.0,Tree SHAP,Log odds,300,155
+XGBoost - Full,categorical__order_country_Sri Lanka,0.0,0.0,Tree SHAP,Log odds,300,156
+XGBoost - Full,categorical__order_country_Suazilandia,0.0,0.0,Tree SHAP,Log odds,300,157
+XGBoost - Full,categorical__order_country_Sudán del Sur,0.0,0.0,Tree SHAP,Log odds,300,158
+XGBoost - Full,categorical__order_country_Tayikistán,0.0,0.0,Tree SHAP,Log odds,300,159
+XGBoost - Full,categorical__order_country_Suiza,0.0,0.0,Tree SHAP,Log odds,300,160
+XGBoost - Full,categorical__order_country_Surinam,0.0,0.0,Tree SHAP,Log odds,300,161
+XGBoost - Full,categorical__order_country_Sáhara Occidental,0.0,0.0,Tree SHAP,Log odds,300,162
+XGBoost - Full,categorical__order_country_Tailandia,0.0,0.0,Tree SHAP,Log odds,300,163
+XGBoost - Full,categorical__order_country_Taiwán,0.0,0.0,Tree SHAP,Log odds,300,164
+XGBoost - Full,categorical__order_country_Tanzania,0.0,0.0,Tree SHAP,Log odds,300,165
+XGBoost - Full,categorical__order_region_Southeast Asia,0.0,0.0,Tree SHAP,Log odds,300,166
+XGBoost - Full,categorical__order_country_Madagascar,0.0,0.0,Tree SHAP,Log odds,300,167
+XGBoost - Full,categorical__order_country_Mongolia,0.0,0.0,Tree SHAP,Log odds,300,168
+XGBoost - Full,categorical__order_country_Moldavia,0.0,0.0,Tree SHAP,Log odds,300,169
+XGBoost - Full,categorical__order_country_Argelia,0.0,0.0,Tree SHAP,Log odds,300,170
+XGBoost - Full,categorical__order_country_Corea del Sur,0.0,0.0,Tree SHAP,Log odds,300,171
+XGBoost - Full,categorical__order_country_Costa Rica,0.0,0.0,Tree SHAP,Log odds,300,172
+XGBoost - Full,categorical__order_country_Costa de Marfil,0.0,0.0,Tree SHAP,Log odds,300,173
+XGBoost - Full,categorical__order_country_Croacia,0.0,0.0,Tree SHAP,Log odds,300,174
+XGBoost - Full,categorical__order_country_Arabia Saudí,0.0,0.0,Tree SHAP,Log odds,300,175
+XGBoost - Full,categorical__order_country_Dinamarca,0.0,0.0,Tree SHAP,Log odds,300,176
+XGBoost - Full,categorical__order_country_Egipto,0.0,0.0,Tree SHAP,Log odds,300,177
+XGBoost - Full,categorical__order_country_Angola,0.0,0.0,Tree SHAP,Log odds,300,178
+XGBoost - Full,categorical__order_country_Emiratos Árabes Unidos,0.0,0.0,Tree SHAP,Log odds,300,179
+XGBoost - Full,categorical__order_country_Eritrea,0.0,0.0,Tree SHAP,Log odds,300,180
+XGBoost - Full,categorical__order_country_Eslovaquia,0.0,0.0,Tree SHAP,Log odds,300,181
+XGBoost - Full,categorical__order_country_Eslovenia,0.0,0.0,Tree SHAP,Log odds,300,182
+XGBoost - Full,categorical__order_country_España,0.0,0.0,Tree SHAP,Log odds,300,183
+XGBoost - Full,categorical__order_country_Estonia,0.0,0.0,Tree SHAP,Log odds,300,184
+XGBoost - Full,categorical__order_country_Chipre,0.0,0.0,Tree SHAP,Log odds,300,185
+XGBoost - Full,categorical__order_country_China,0.0,0.0,Tree SHAP,Log odds,300,186
+XGBoost - Full,categorical__order_country_Chad,0.0,0.0,Tree SHAP,Log odds,300,187
+XGBoost - Full,categorical__order_country_Botsuana,0.0,0.0,Tree SHAP,Log odds,300,188
+XGBoost - Full,categorical__order_country_Baréin,0.0,0.0,Tree SHAP,Log odds,300,189
+XGBoost - Full,categorical__order_country_Belice,0.0,0.0,Tree SHAP,Log odds,300,190
+XGBoost - Full,categorical__order_country_Benín,0.0,0.0,Tree SHAP,Log odds,300,191
+XGBoost - Full,categorical__order_country_Bielorrusia,0.0,0.0,Tree SHAP,Log odds,300,192
+XGBoost - Full,categorical__order_country_Bolivia,0.0,0.0,Tree SHAP,Log odds,300,193
+XGBoost - Full,categorical__order_country_Bosnia y Herzegovina,0.0,0.0,Tree SHAP,Log odds,300,194
+XGBoost - Full,categorical__order_country_Azerbaiyán,0.0,0.0,Tree SHAP,Log odds,300,195
+XGBoost - Full,categorical__order_country_Armenia,0.0,0.0,Tree SHAP,Log odds,300,196
+XGBoost - Full,categorical__order_country_Bulgaria,0.0,0.0,Tree SHAP,Log odds,300,197
+XGBoost - Full,categorical__order_country_Burkina Faso,0.0,0.0,Tree SHAP,Log odds,300,198
+XGBoost - Full,categorical__order_country_Burundi,0.0,0.0,Tree SHAP,Log odds,300,199
+XGBoost - Full,categorical__order_country_Bután,0.0,0.0,Tree SHAP,Log odds,300,200
+XGBoost - Full,categorical__order_country_Austria,0.0,0.0,Tree SHAP,Log odds,300,201
+XGBoost - Full,categorical__order_country_Camboya,0.0,0.0,Tree SHAP,Log odds,300,202
+XGBoost - Full,categorical__order_country_Etiopía,0.0,0.0,Tree SHAP,Log odds,300,203
+XGBoost - Full,categorical__order_country_Albania,0.0,0.0,Tree SHAP,Log odds,300,204
+XGBoost - Full,categorical__order_country_Afganistán,0.0,0.0,Tree SHAP,Log odds,300,205
+XGBoost - Full,categorical__order_country_Luxemburgo,0.0,0.0,Tree SHAP,Log odds,300,206
+XGBoost - Full,categorical__order_country_Kuwait,0.0,0.0,Tree SHAP,Log odds,300,207
+XGBoost - Full,categorical__order_country_Laos,0.0,0.0,Tree SHAP,Log odds,300,208
+XGBoost - Full,categorical__order_country_Lesoto,0.0,0.0,Tree SHAP,Log odds,300,209
+XGBoost - Full,categorical__order_country_Liberia,0.0,0.0,Tree SHAP,Log odds,300,210
+XGBoost - Full,categorical__order_country_Libia,0.0,0.0,Tree SHAP,Log odds,300,211
+XGBoost - Full,categorical__order_country_Lituania,0.0,0.0,Tree SHAP,Log odds,300,212
+XGBoost - Full,categorical__order_country_Líbano,0.0,0.0,Tree SHAP,Log odds,300,213
+XGBoost - Full,categorical__order_country_Jordania,0.0,0.0,Tree SHAP,Log odds,300,214
+XGBoost - Full,categorical__order_country_Macedonia,0.0,0.0,Tree SHAP,Log odds,300,215
+XGBoost - Full,categorical__order_country_Barbados,0.0,0.0,Tree SHAP,Log odds,300,216
+XGBoost - Full,categorical__order_region_Southern Africa,0.0,0.0,Tree SHAP,Log odds,300,217
+XGBoost - Full,categorical__order_country_Mali,0.0,0.0,Tree SHAP,Log odds,300,218
+XGBoost - Full,categorical__order_country_Martinica,0.0,0.0,Tree SHAP,Log odds,300,219
+XGBoost - Full,categorical__order_country_Mauritania,0.0,0.0,Tree SHAP,Log odds,300,220
+XGBoost - Full,categorical__order_country_Kirguistán,0.0,0.0,Tree SHAP,Log odds,300,221
+XGBoost - Full,categorical__order_region_West Asia,0.0,0.0,Tree SHAP,Log odds,300,222
+XGBoost - Full,categorical__order_country_Gabón,0.0,0.0,Tree SHAP,Log odds,300,223
+XGBoost - Full,categorical__order_country_Guinea-Bissau,0.0,0.0,Tree SHAP,Log odds,300,224
+XGBoost - Full,categorical__order_country_Georgia,0.0,0.0,Tree SHAP,Log odds,300,225
+XGBoost - Full,categorical__order_country_Grecia,0.0,0.0,Tree SHAP,Log odds,300,226
+XGBoost - Full,categorical__order_country_Guadalupe,0.0,0.0,Tree SHAP,Log odds,300,227
+XGBoost - Full,categorical__order_country_Guayana Francesa,0.0,0.0,Tree SHAP,Log odds,300,228
+XGBoost - Full,categorical__order_country_Guinea,0.0,0.0,Tree SHAP,Log odds,300,229
+XGBoost - Full,categorical__order_country_Guinea Ecuatorial,0.0,0.0,Tree SHAP,Log odds,300,230
+XGBoost - Full,categorical__order_country_Guyana,0.0,0.0,Tree SHAP,Log odds,300,231
+XGBoost - Full,categorical__order_country_Irán,0.0,0.0,Tree SHAP,Log odds,300,232
+XGBoost - Full,categorical__order_country_Honduras,0.0,0.0,Tree SHAP,Log odds,300,233
+XGBoost - Full,categorical__order_country_Hong Kong,0.0,0.0,Tree SHAP,Log odds,300,234
+XGBoost - Full,categorical__order_country_India,0.0,0.0,Tree SHAP,Log odds,300,235
+XGBoost - Full,categorical__order_country_Indonesia,0.0,0.0,Tree SHAP,Log odds,300,236
+XGBoost - Full,categorical__order_country_Irak,0.0,0.0,Tree SHAP,Log odds,300,237
+XGBoost - Full,categorical__order_country_Irlanda,0.0,0.0,Tree SHAP,Log odds,300,238
+XGBoost - Full,categorical__order_size_band_Single Unit,0.0,0.0,Tree SHAP,Log odds,300,239

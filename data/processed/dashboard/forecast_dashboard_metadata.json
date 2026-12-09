@@ -1,0 +1,160 @@
+{
+    "project": "Supply Chain Operations Control Tower",
+    "module": "Demand Forecasting",
+    "historical_data_end": "2018-01-31",
+    "forecast_start": "2018-02-01",
+    "forecast_end": "2018-03-02",
+    "target": "Daily non-canceled ordered units",
+    "planning_horizons": [
+        7,
+        14,
+        30
+    ],
+    "deployment_status": "Demonstration Only",
+    "verified_models": [
+        "ARIMA Full History",
+        "ARIMA Recent History",
+        "Moving Average 14",
+        "Moving Average 28"
+    ],
+    "model_selection": {
+        "Fixed Origin": {
+            "champion": "Simple Exponential Smoothing",
+            "champion_family": "Statistical",
+            "fallback": "Moving Average 14",
+            "validation_wape_pct": 7.7860964927444645,
+            "test_wape_pct": 390.4931571822987
+        },
+        "Walk Forward": {
+            "champion": "ARIMA (1,1,1)",
+            "champion_family": "Statistical",
+            "fallback": "Moving Average 28",
+            "validation_wape_pct": 7.861540541694038,
+            "test_wape_pct": 28.635517074820307
+        }
+    },
+    "future_model_selection": {
+        "7": {
+            "model": "Moving Average 28",
+            "forecast_total_units": 459.89676635351907,
+            "average_daily_units": 65.69953805050272,
+            "backtest_wape_pct": 2.4650749056005377
+        },
+        "14": {
+            "model": "Moving Average 28",
+            "forecast_total_units": 920.3429596887111,
+            "average_daily_units": 65.73878283490794,
+            "backtest_wape_pct": 2.4027840943571053
+        },
+        "30": {
+            "model": "Moving Average 28",
+            "forecast_total_units": 1973.098657873437,
+            "average_daily_units": 65.76995526244791,
+            "backtest_wape_pct": 2.3072605254911145
+        }
+    },
+    "limitations": [
+        "Forecasts are historical demonstrations, not current predictions.",
+        "Recent-regime backtests are exploratory, not independent holdouts.",
+        "Backtest forecast windows may overlap.",
+        "Prediction intervals are model-based and not guaranteed.",
+        "Daily prediction intervals must not be summed into horizon intervals.",
+        "SES and moving-average prediction intervals were not estimated.",
+        "Forecasts represent ordered units, not confirmed fulfilled demand.",
+        "Inventory levels, lead times and service targets are unavailable.",
+        "Different horizon-specific models may produce inconsistent totals.",
+        "Only load pickle model files from trusted sources."
+    ],
+    "dashboard_files": [
+        {
+            "file": "champion_baseline_improvement.csv",
+            "rows": 4,
+            "columns": 7,
+            "size_bytes": 577
+        },
+        {
+            "file": "forecast_champion_models.csv",
+            "rows": 4,
+            "columns": 12,
+            "size_bytes": 929
+        },
+        {
+            "file": "forecast_kpis.csv",
+            "rows": 17,
+            "columns": 4,
+            "size_bytes": 1308
+        },
+        {
+            "file": "forecast_model_metrics.csv",
+            "rows": 61,
+            "columns": 16,
+            "size_bytes": 12440
+        },
+        {
+            "file": "forecast_model_reload_validation.csv",
+            "rows": 6,
+            "columns": 7,
+            "size_bytes": 653
+        },
+        {
+            "file": "forecast_monitoring.csv",
+            "rows": 246,
+            "columns": 16,
+            "size_bytes": 54987
+        },
+        {
+            "file": "forecast_structural_performance.csv",
+            "rows": 60,
+            "columns": 13,
+            "size_bytes": 11910
+        },
+        {
+            "file": "future_demand_forecasts.csv",
+            "rows": 180,
+            "columns": 17,
+            "size_bytes": 32211
+        },
+        {
+            "file": "future_forecast_backtest_metrics.csv",
+            "rows": 18,
+            "columns": 16,
+            "size_bytes": 3244
+        },
+        {
+            "file": "historical_daily_demand.csv",
+            "rows": 1127,
+            "columns": 46,
+            "size_bytes": 443843
+        },
+        {
+            "file": "historical_forecast_predictions.csv",
+            "rows": 6542,
+            "columns": 9,
+            "size_bytes": 756425
+        },
+        {
+            "file": "recommended_demand_forecast.csv",
+            "rows": 3,
+            "columns": 15,
+            "size_bytes": 1036
+        },
+        {
+            "file": "selected_demand_forecasts.csv",
+            "rows": 51,
+            "columns": 20,
+            "size_bytes": 9850
+        },
+        {
+            "file": "weekly_demand_forecast.csv",
+            "rows": 30,
+            "columns": 8,
+            "size_bytes": 2700
+        },
+        {
+            "file": "xgboost_feature_importance.csv",
+            "rows": 76,
+            "columns": 3,
+            "size_bytes": 2864
+        }
+    ]
+}
