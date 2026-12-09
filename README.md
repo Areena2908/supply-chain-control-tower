@@ -1,5 +1,9 @@
 # Supply Chain Operations Control Tower
 
+[![Live Streamlit App](https://img.shields.io/badge/Live_Demo-Streamlit_Control_Tower-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://supply-chain-control-tower-ifyiq2uqrthnrn7tk97xh9.streamlit.app/)
+
+**Live Interactive Dashboard:** [Launch Supply Chain Control Tower](https://supply-chain-control-tower-ifyiq2uqrthnrn7tk97xh9.streamlit.app/)
+
 An end-to-end supply chain analytics and decision-support platform combining SQL, Python, business intelligence, demand forecasting, and machine learning.
 
 ## Project Overview
@@ -114,6 +118,8 @@ flowchart TD
 - Net sales and recorded profitability
 - Operational performance monitoring
 
+![Executive Overview](assets/screenshots/01_executive_overview.png)
+
 ### 2. Logistics Performance
 
 - Shipping mode analysis
@@ -122,12 +128,16 @@ flowchart TD
 - Shipping delay analysis
 - Operational bottleneck identification
 
+![Logistics Performance](assets/screenshots/02_logistics_performance.png)
+
 ### 3. Regional Analysis
 
 - Geographic performance comparison
 - Regional delivery risks
 - Market-level operational analysis
 - Regional performance trends
+
+![Regional Analysis](assets/screenshots/03_regional_analysis.png)
 
 ### 4. Product and Demand
 
@@ -137,6 +147,8 @@ flowchart TD
 - Order quantity analysis
 - Product demand trends
 
+![Product and Demand](assets/screenshots/04_product_and_demand.png)
+
 ### 5. Financial Analysis
 
 - Net sales analysis
@@ -144,6 +156,8 @@ flowchart TD
 - Profit margin analysis
 - Financial reconciliation
 - Product and category financial performance
+
+![Financial Analysis](assets/screenshots/05_financial_analysis.png)
 
 ### 6. Demand Forecasting
 
@@ -157,6 +171,8 @@ flowchart TD
 - Structural demand change identification
 - Model explainability
 
+![Demand Forecasting](assets/screenshots/06_demand_forecasting.png)
+
 ### 7. Predictive Risk Intelligence
 
 - Late delivery classification
@@ -168,6 +184,8 @@ flowchart TD
 - SHAP explainability
 - Risk monitoring
 - Model governance
+
+![Predictive Risk Intelligence](assets/screenshots/07_predictive_risk_intelligence.png)
 
 ## Key Analytical Findings
 
