@@ -1,0 +1,5 @@
+strategy,dataset,champion_model,baseline_model,champion_wape_pct,baseline_wape_pct,relative_error_reduction_pct
+Fixed Origin,Validation,Simple Exponential Smoothing,Moving Average 14,7.786096492744464,7.871251185511962,1.081844433121837
+Fixed Origin,Test,Simple Exponential Smoothing,Moving Average 14,390.4931571822987,382.31823626205846,-2.138250322602134
+Walk Forward,Validation,"ARIMA (1,1,1)",Moving Average 28,7.861540541694038,8.062460970502881,2.4920483899881933
+Walk Forward,Test,"ARIMA (1,1,1)",Moving Average 28,28.635517074820307,47.0002203539223,39.07365357185907

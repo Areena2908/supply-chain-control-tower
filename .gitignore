@@ -4,10 +4,11 @@
 # Git Ignore Configuration
 # ============================================================
 
-# Raw and processed data
+# Raw and intermediate processed data (keep only PII-free dashboard artifacts)
 data/raw/
-data/processed/
-*.duckdb
+data/processed/*
+!data/processed/supply_chain.duckdb
+!data/processed/dashboard/
 *.duckdb.wal
 *.db
 *.sqlite

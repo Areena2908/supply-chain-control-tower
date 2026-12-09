@@ -1,0 +1,5 @@
+shipping_mode,total_orders,actual_late_orders,average_predicted_risk,selected_for_review,actual_late_rate_pct,risk_calibration_gap_pp
+First Class,1233,1233,99.8322,1233,100.0,-0.1678009033203125
+Same Day,442,231,52.2569,231,52.262443438914026,-0.005542651560510592
+Second Class,1582,1270,77.59016,145,80.27812895069532,-2.6879723955195374
+Standard Class,4786,1902,40.6684,0,39.740910990388635,0.927488820402381
