@@ -1,0 +1,76 @@
+
+# ============================================================
+# Supply Chain Operations Control Tower
+# Git Ignore Configuration
+# ============================================================
+
+# Raw and processed data
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated model artifacts
+models/
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+
+# Generated reports - pending publication review
+reports/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# Backup and temporary files
+*.bak
+*.backup
+*.tmp
+*.swp
+*~
+
+# Log files
+*.log
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/
